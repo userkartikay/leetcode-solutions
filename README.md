@@ -16,6 +16,7 @@ my solutions to leetcode problems
 | [0046-permutations](https://github.com/userkartikay/leetcode-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/userkartikay/leetcode-solutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/userkartikay/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/userkartikay/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/userkartikay/leetcode-solutions/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/userkartikay/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/userkartikay/leetcode-solutions/tree/master/0075-sort-colors) |
@@ -434,6 +435,7 @@ my solutions to leetcode problems
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/userkartikay/leetcode-solutions/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/userkartikay/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/userkartikay/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/userkartikay/leetcode-solutions/tree/master/0079-word-search) |
 ## Monotonic Stack
@@ -447,6 +449,7 @@ my solutions to leetcode problems
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/userkartikay/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/userkartikay/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [1920-build-array-from-permutation](https://github.com/userkartikay/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/userkartikay/leetcode-solutions/tree/master/1929-concatenation-of-array) |
